@@ -1,4 +1,3 @@
-# Gathering Pertinent Information
 
 ## NEED STATEMENT
 For an upcoming event in KLETECH, there is a need for a fully automatic Wax Carving Machine in order to entertain the audience.
