@@ -13,6 +13,9 @@ YouTube Videos and Other Online Websites
 
 This is an industrial level 4 Axis CNC Router Wax Carving machine that is being used to carve big sized wax blocks into the desired model. It is using heavy duty motors and advanced circuit boards to function as it is designed to work for long periods and also on hard wax some times.
 
+[Video Of Industrial Wax Carving Machine](https://www.youtube.com/watch?v=-CpudjJcXkI)
+
+
 ![Wax mould](https://github.com/akarsh00123/Repo-14/blob/master/Manufactured%20Wax%20Mold.jpg)
 
 This is a mould created by a carving machine into which wax can be poured and removed after forming. This can be done using some high RPM DC motors and sharp metal tips attached to the motors, along with an Arduino mega board to control all these operations. This is one of the methods by which a desired wax model can be obtained. However the was workpiece is not directly carved by a machine, first a mould is made by a carving machine and then hot wax is poured into the mould.
@@ -30,3 +33,5 @@ DIY Programmed Motor
 ![](https://github.com/akarsh00123/Repo-14/blob/master/mini%20cnc.jpg)
 
 Using a motor, some gears and a frame made out of any feasible material like wood and an arduino board, a machine is constructed which carves wax vertically and slowly. This is comparatively less advanced than the CNC Machine but is significantly cheaper and not meant only for industrial purpose. 
+
+### 3. Some of the DIY Projects
